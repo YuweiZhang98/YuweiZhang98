@@ -1,5 +1,5 @@
-- 👋 @YuweiZhang98
-- 👀 Research interest: Cancer Biology
+- 👋 Yuwei @YuweiZhang98
+- 👀 Research interest: Cancer Biology | Immuno-oncology
 - 🌱 Currently learning R & Python & Linux
 - 📫 yuwei@iastate.edu
 
